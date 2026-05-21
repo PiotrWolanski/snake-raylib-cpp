@@ -1,0 +1,15 @@
+# Compiled executables and build outputs
+*.exe
+*.dll
+*.o
+*.obj
+*.dsym
+main
+
+# Editor settings
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
