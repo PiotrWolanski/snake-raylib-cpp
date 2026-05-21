@@ -29,7 +29,7 @@ The project is kept as part of my programming learning history and as an example
 
 - C++
 - Raylib
-- Makefile
+- Makefile based on the default Raylib template
 
 ## Project structure
 
